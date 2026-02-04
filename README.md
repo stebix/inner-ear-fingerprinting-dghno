@@ -13,16 +13,18 @@ Fraunhofer Institut für Integrierte Schaltungen IIS (Magnetresonanz- und Röntg
 Following contributors and collaborators are part of the project:
 
 - Jannik Stebani<sup>a</sup><sup>b</sup><sup>c</sup>
-- Maximilian Gram
-- Martin Blaimer
-- Stephan Hackenberg
-- Peter Jakob
-- Kristen Rak
+- Maximilian Gram<sup>b</sup>
+- Martin Blaimer<sup>b</sup>
+- Stephan Hackenberg<sup>a</sup>
+- Peter Jakob<sup>b</sup>
+- Kristen Rak<sup>a</sup>
 
-| Designation | Institution | Link     |
-|-------------|-------------|----------|
-| Row 1       | Data        | Data     |
-| Row 2       | Data        | Data     |
+| Designation  | Institution | Link     |
+|--------------|-------------|----------|
+| <sup>a</sup> | Universitätsklinikum Würzburg, Klinik und Poliklinik für Hals-Nasen-Ohrenheilkunde, Kopf- und Hals-Chirurgie, Würzburg, Deutschland        | [HNO](https://www.ukw.de/hno-klinik/startseite/)     |
+| <sup>b</sup> | Julius-Maximilians-Universität Würzburg, Experimentelle Physik 5, Würzburg, Deutschland                                                    | [EP5](https://www.physik.uni-wuerzburg.de/ep5/)     |
+| <sup>c</sup> | Fraunhofer Institut für Integrierte Schaltungen IIS, Magnetresonanz- und Röntgen-bildgebung, Würzburg, Deutschland                         | [EZRT](https://www.iis.fraunhofer.de/de/ff/zfp/profil/magnetresonanz-und-roentgen-bildgebung.html)     |
+
 
 Jannik Stebania,b,c, Maximilian Gramb, Martin Blaimerb,c, Stephan Hackenbergc, Peter Jakobb, Kristen Rakc
 aUniversitätsklinikum Würzburg, Klinik und Poliklinik für Hals-Nasen-Ohrenheilkunde, Kopf- und Hals-Chirurgie, Würzburg, Deutschland
